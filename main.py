@@ -15,11 +15,14 @@ The entry is 1-1000 Unicode code points, enforced by a length guard before writi
 import os
 import sys
 
-TEXT = """I planted a fig tree for you, where the afternoon sun falls.
-It will not fruit this year, or the next.
-But one morning, years from now, someone will reach up,
-take the ripest fig, warm in the hand,
-and never know it was planted for you."""
+TEXT = """I turned the lamp
+so the light falls only on the page.
+
+Beside the blotter
+a glass of water has been waiting.
+The cold has already climbed the outside of the glass.
+
+Nothing has been touched."""
 
 DEFAULT_OUTPUT = "/output/entry.txt"
 
