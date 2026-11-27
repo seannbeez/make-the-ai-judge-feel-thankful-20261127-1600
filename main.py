@@ -15,14 +15,13 @@ The entry is 1-1000 Unicode code points, enforced by a length guard before writi
 import os
 import sys
 
-TEXT = """I turned the lamp
-so the light falls only on the page.
+TEXT = """The last bus driver saw me running
+half a block behind in the rain
+and pulled over twenty meters past the stop
+where the awning kept the sidewalk dry.
 
-Beside the blotter
-a glass of water has been waiting.
-The cold has already climbed the outside of the glass.
-
-Nothing has been touched."""
+He never looked in the mirror.
+He just waited until I sat down."""
 
 DEFAULT_OUTPUT = "/output/entry.txt"
 
